@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "scraped_at": "2026-11-28T18:42:59.210692+00:00",
+  "scraped_at": "2026-11-29T19:02:01.486634+00:00",
   "event_count": 16,
   "events": [
     {
@@ -20,9 +20,9 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "ev_42d117e2",
+      "id": "ev_cce4947d",
       "title": "Made in Philadelphia Holiday Market",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "time": "12:00 PM",
       "venue": "Dilworth Park",
       "addr": "1 S. 15th St., Philadelphia",
@@ -33,13 +33,13 @@
       "description": "Shop small this season with handcrafted gifts from local makers. Check back soon for a list of vendors. The market closes at 5 p.m. on Thanksgiving and Christmas Eve and is closed Christmas Day.",
       "source": "centercityphila.org",
       "priority": 2,
-      "ticketUrl": "https://centercityphila.org/event/made-in-philadelphia-holiday-market-7/",
+      "ticketUrl": "https://centercityphila.org/event/made-in-philadelphia-holiday-market/2026-11-29/",
       "end_date": "2027-01-01"
     },
     {
-      "id": "ev_39df1727",
+      "id": "ev_2498a999",
       "title": "Seeking Profit and Powerat the Independence Seaport Museum",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "time": "Various",
       "venue": "Philadelphia",
       "addr": "Philadelphia, PA 19106",
@@ -66,7 +66,7 @@
       "source": "centercityphila.org",
       "priority": 2,
       "ticketUrl": "https://centercityphila.org/event/happy-hour-at-the-rothman-orthopaedics-cabin/2026-11-30/",
-      "end_date": "2027-01-27"
+      "end_date": "2027-01-28"
     },
     {
       "id": "ev_b08d837e",
@@ -83,7 +83,7 @@
       "source": "centercityphila.org",
       "priority": 2,
       "ticketUrl": "https://centercityphila.org/event/college-nights-presented-by-temple-university-2/2026-12-03/",
-      "end_date": "2027-01-21"
+      "end_date": "2027-01-28"
     },
     {
       "id": "ev_e3a29a85",
@@ -208,7 +208,7 @@
       "source": "centercityphila.org",
       "priority": 2,
       "ticketUrl": "https://centercityphila.org/event/trivia/2027-01-14/",
-      "end_date": "2027-01-21"
+      "end_date": "2027-01-28"
     },
     {
       "id": "ev_0bbeb230",
