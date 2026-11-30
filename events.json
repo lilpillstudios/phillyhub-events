@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "scraped_at": "2026-11-29T19:02:01.486634+00:00",
-  "event_count": 16,
+  "scraped_at": "2026-11-30T23:56:52.941399+00:00",
+  "event_count": 17,
   "events": [
     {
       "id": "ev_453e6ed0",
@@ -20,9 +20,9 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "ev_cce4947d",
+      "id": "ev_c3ad7b32",
       "title": "Made in Philadelphia Holiday Market",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "12:00 PM",
       "venue": "Dilworth Park",
       "addr": "1 S. 15th St., Philadelphia",
@@ -33,23 +33,8 @@
       "description": "Shop small this season with handcrafted gifts from local makers. Check back soon for a list of vendors. The market closes at 5 p.m. on Thanksgiving and Christmas Eve and is closed Christmas Day.",
       "source": "centercityphila.org",
       "priority": 2,
-      "ticketUrl": "https://centercityphila.org/event/made-in-philadelphia-holiday-market/2026-11-29/",
+      "ticketUrl": "https://centercityphila.org/event/made-in-philadelphia-holiday-market/2026-11-30/",
       "end_date": "2027-01-01"
-    },
-    {
-      "id": "ev_2498a999",
-      "title": "Seeking Profit and Powerat the Independence Seaport Museum",
-      "date": "2026-11-29",
-      "time": "Various",
-      "venue": "Philadelphia",
-      "addr": "Philadelphia, PA 19106",
-      "lat": 39.9524,
-      "lng": -75.1636,
-      "cat": "festival",
-      "free": false,
-      "description": "",
-      "source": "visitphilly.com",
-      "priority": 1
     },
     {
       "id": "ev_65593575",
@@ -66,7 +51,22 @@
       "source": "centercityphila.org",
       "priority": 2,
       "ticketUrl": "https://centercityphila.org/event/happy-hour-at-the-rothman-orthopaedics-cabin/2026-11-30/",
-      "end_date": "2027-01-28"
+      "end_date": "2027-01-29"
+    },
+    {
+      "id": "ev_826f3c35",
+      "title": "Seeking Profit and Powerat the Independence Seaport Museum",
+      "date": "2026-11-30",
+      "time": "Various",
+      "venue": "Philadelphia",
+      "addr": "Philadelphia, PA 19106",
+      "lat": 39.9524,
+      "lng": -75.1636,
+      "cat": "festival",
+      "free": false,
+      "description": "",
+      "source": "visitphilly.com",
+      "priority": 1
     },
     {
       "id": "ev_b08d837e",
@@ -162,6 +162,21 @@
       "priority": 1
     },
     {
+      "id": "ev_d7c1634f",
+      "title": "Washington Crossing Commemorates 250 Years",
+      "date": "2026-12-25",
+      "time": "Various",
+      "venue": "Philadelphia",
+      "addr": "",
+      "lat": 39.9524,
+      "lng": -75.1636,
+      "cat": "america250",
+      "free": false,
+      "description": "Don’t Miss the Boat for a Once-in-a-Lifetime Celebration of America’s 250th Anniversary! The Countdown to 2026 December 25, 2026, marks the 250th anniversary of a pivotal moment in our nation’s founding: George Washington’s daring crossing of the Delaware River. This courageous act, and the military victories that followed, turned the tide of the American Revolution",
+      "source": "visitphilly.com",
+      "priority": 1
+    },
+    {
       "id": "ev_926fa9e6",
       "title": "The Declaration's Journeyat the Museum of the American Revolution",
       "date": "2027-01-03",
@@ -191,7 +206,7 @@
       "source": "centercityphila.org",
       "priority": 2,
       "ticketUrl": "https://centercityphila.org/event/fireside-fridays/2027-01-08/",
-      "end_date": "2027-01-22"
+      "end_date": "2027-01-29"
     },
     {
       "id": "ev_033b61ac",
