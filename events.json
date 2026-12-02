@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "scraped_at": "2026-11-30T23:56:52.941399+00:00",
+  "scraped_at": "2026-12-02T08:32:19.006608+00:00",
   "event_count": 17,
   "events": [
     {
@@ -20,9 +20,9 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "ev_c3ad7b32",
+      "id": "ev_fac5a7bb",
       "title": "Made in Philadelphia Holiday Market",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "time": "12:00 PM",
       "venue": "Dilworth Park",
       "addr": "1 S. 15th St., Philadelphia",
@@ -33,13 +33,13 @@
       "description": "Shop small this season with handcrafted gifts from local makers. Check back soon for a list of vendors. The market closes at 5 p.m. on Thanksgiving and Christmas Eve and is closed Christmas Day.",
       "source": "centercityphila.org",
       "priority": 2,
-      "ticketUrl": "https://centercityphila.org/event/made-in-philadelphia-holiday-market/2026-11-30/",
+      "ticketUrl": "https://centercityphila.org/event/made-in-philadelphia-holiday-market/2026-12-02/",
       "end_date": "2027-01-01"
     },
     {
-      "id": "ev_65593575",
+      "id": "ev_75b6446b",
       "title": "Happy Hour at the Rothman Orthopaedics Cabin",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "time": "5:00 PM",
       "venue": "Dilworth Park",
       "addr": "1 S. 15th St., Philadelphia",
@@ -50,13 +50,13 @@
       "description": "Join us with your friends and coworkers Monday through Friday at the Rothman Orthopaedics Cabin, for a fun night out sipping discounted drinks featuring Basil Hayden® bourbon and Sam Adams Lager. The Cabin also offers light bites and sandwiches.",
       "source": "centercityphila.org",
       "priority": 2,
-      "ticketUrl": "https://centercityphila.org/event/happy-hour-at-the-rothman-orthopaedics-cabin/2026-11-30/",
+      "ticketUrl": "https://centercityphila.org/event/happy-hour-at-the-rothman-orthopaedics-cabin/2026-12-02/",
       "end_date": "2027-01-29"
     },
     {
-      "id": "ev_826f3c35",
+      "id": "ev_3c544996",
       "title": "Seeking Profit and Powerat the Independence Seaport Museum",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "time": "Various",
       "venue": "Philadelphia",
       "addr": "Philadelphia, PA 19106",
