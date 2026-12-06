@@ -9,9 +9,10 @@ Architecture:
   City Events (phila.gov fallback)
   manual_events.json (Z's curated, priority boost)
   Live feeds (rolling, refill every day):
-    Eventbrite Philly (JSON-LD on search pages, all + free)
     Center City District (The Events Calendar REST API)
     Ticketmaster Discovery API (only if TICKETMASTER_API_KEY is set)
+  Eventbrite: no longer scraped; events already in events.json are kept
+    until their date passes
   Carry-over: a live feed that comes back empty keeps its last good
     still-upcoming events (up to CARRY_DAYS old)
        ↓
@@ -39,8 +40,6 @@ FEED_HORIZON_DAYS = 60
 PHILLY_BOX = (39.85,40.15,-75.35,-75.0)  # lat_min, lat_max, lng_min, lng_max (keeps Camden, drops outer NJ)
 # Feed listings are user-posted; keep the app store-safe
 BLOCK_KW = ["lust","sexy","strip club","stripper","erotic","xxx","kink","bdsm","nsfw","burlesque","fetish","swingers"]
-EVENTBRITE_FEEDS = [("https://www.eventbrite.com/d/pa--philadelphia/all-events/?page={}",6,False),
-                    ("https://www.eventbrite.com/d/pa--philadelphia/free--events/?page={}",3,True)]
 TRIBE_SITES = [("https://centercityphila.org/wp-json/tribe/events/v1/events","centercityphila.org")]
 TICKETMASTER_URL = "https://app.ticketmaster.com/discovery/v2/events.json"
 TM_PAGE_SIZE, TM_MAX_PAGES = 190, 5
@@ -440,43 +439,6 @@ def collapse_recurring(events):
         if last>g["date"]: g["end_date"]=last
     return list(groups.values())
 
-def scrape_eventbrite(verbose=False):
-    events, seen = [], set()
-    for tmpl,pages,free in EVENTBRITE_FEEDS:
-        for page in range(1,pages+1):
-            time.sleep(FOLLOW_DELAY)
-            soup = fetch(tmpl.format(page), verbose)
-            if not soup: break
-            found = 0
-            for sc in soup.find_all("script",{"type":"application/ld+json"}):
-                try: data = json.loads(sc.string or "")
-                except ValueError: continue
-                items = data.get("itemListElement",[]) if isinstance(data,dict) else []
-                for it in items:
-                    e = it.get("item",{}) if isinstance(it,dict) else {}
-                    if "Event" not in str(e.get("@type","")): continue
-                    found += 1
-                    loc = e.get("location") or {}
-                    geo, adr = loc.get("geo") or {}, loc.get("address") or {}
-                    date = (e.get("startDate") or "")[:10]
-                    url = e.get("url")
-                    if url in seen:
-                        # Seen in the all-events pass; the free pass only upgrades the flag
-                        if free: next((x for x in events if x.get("ticketUrl")==url),{})["free"]=True
-                        continue
-                    if not _in_window(date) or not _in_philly(geo.get("latitude"),geo.get("longitude")): continue
-                    seen.add(url)
-                    addr = ", ".join(x for x in [adr.get("streetAddress"),adr.get("addressLocality")] if x)
-                    events.append(_feed_event(e.get("name",""),date,(e.get("endDate") or "")[:10],"See listing",
-                        loc.get("name",""),addr,geo["latitude"],geo["longitude"],_clean(e.get("description")),
-                        url,"eventbrite.com",free))
-            if verbose: print(f"  [eventbrite] {tmpl.format(page)[34:]} → {found} listed")
-            if not found: break
-    events = collapse_recurring(events)
-    events = [e for e in events if _feed_ok(e)]
-    if verbose: print(f"[eventbrite] Total: {len(events)}")
-    return events
-
 def scrape_tribe(verbose=False):
     events = []
     today = datetime.now().strftime("%Y-%m-%d")
@@ -561,6 +523,14 @@ def carry_over(source, fresh, prev_path, verbose=False):
     if verbose and kept: print(f"[carry-over] {source}: feed empty today, keeping {len(kept)} from last run")
     return kept
 
+def keep_previous(source, prev_path, verbose=False):
+    """Retired feeds: keep the events already in events.json; filter_future drops each one after its date."""
+    try: prev = json.loads(Path(prev_path).read_text(encoding="utf-8")).get("events",[])
+    except Exception: return []
+    kept = [e for e in prev if e.get("source")==source]
+    if verbose: print(f"[{source}] retired feed, keeping {len(kept)} existing events")
+    return kept
+
 # ═══ Dedup + Filter + Sort ═══
 def dedup(events):
     seen = {}
@@ -598,7 +568,7 @@ def main():
     vp = scrape_visitphilly(args.verbose); all_ev.extend(vp); print(f"  🌐 Visit Philly: {len(vp)}")
     vp_urls = {e.get("link","") for e in vp if e.get("link")}
     dphl = scrape_discoverphl(vp_urls,args.verbose); all_ev.extend(dphl); print(f"  🔗 DiscoverPHL: {len(dphl)}")
-    eb = carry_over("eventbrite.com", scrape_eventbrite(args.verbose), args.output, args.verbose); all_ev.extend(eb); print(f"  🎟  Eventbrite: {len(eb)}")
+    eb = keep_previous("eventbrite.com", args.output, args.verbose); all_ev.extend(eb); print(f"  🎟  Eventbrite: {len(eb)}")
     tribe = carry_over("centercityphila.org", scrape_tribe(args.verbose), args.output, args.verbose); all_ev.extend(tribe); print(f"  🏙  Center City District: {len(tribe)}")
     tmk = carry_over("ticketmaster.com", scrape_ticketmaster(args.verbose), args.output, args.verbose); all_ev.extend(tmk); print(f"  🎤 Ticketmaster: {len(tmk)}")
 
