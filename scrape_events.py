@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
 """
-PhillyHub Event Scraper v2.0
+PhillyHub Event Scraper v2.1
 Lil Pill Studios © 2026
 
 Architecture:
   Visit Philly (anchor-link h2) → structured events
   DiscoverPHL (link index) → follow visitphilly URLs → structured events
-  Soccer Matches (hardcoded, protected)
   City Events (phila.gov fallback)
   manual_events.json (Z's curated, priority boost)
   Live feeds (rolling, refill every day):
     Eventbrite Philly (JSON-LD on search pages, all + free)
     Center City District (The Events Calendar REST API)
     Ticketmaster Discovery API (only if TICKETMASTER_API_KEY is set)
+  Carry-over: a live feed that comes back empty keeps its last good
+    still-upcoming events (up to CARRY_DAYS old)
        ↓
   Merge + Dedup (protected wins) + Priority Sort → events.json
 """
@@ -24,7 +25,9 @@ from urllib.parse import urlparse
 import requests
 from bs4 import BeautifulSoup
 
-HEADERS = {"User-Agent": "PhillyHub-EventScraper/2.0 (Lil Pill Studios; lilpillstudios@gmail.com)"}
+# Optional contact for site operators, set as a repo variable; never hardcoded here
+_CONTACT = os.environ.get("SCRAPER_CONTACT","").strip()
+HEADERS = {"User-Agent": "PhillyHub-EventScraper/2.1" + (f" (+{_CONTACT})" if _CONTACT else "")}
 REQUEST_TIMEOUT = 15
 FOLLOW_DELAY = 1
 
@@ -40,6 +43,8 @@ EVENTBRITE_FEEDS = [("https://www.eventbrite.com/d/pa--philadelphia/all-events/?
                     ("https://www.eventbrite.com/d/pa--philadelphia/free--events/?page={}",3,True)]
 TRIBE_SITES = [("https://centercityphila.org/wp-json/tribe/events/v1/events","centercityphila.org")]
 TICKETMASTER_URL = "https://app.ticketmaster.com/discovery/v2/events.json"
+TM_PAGE_SIZE, TM_MAX_PAGES = 190, 5
+CARRY_DAYS = 10  # how long a failed feed may live on its last good events
 
 VENUE_GEO = {
     "lincoln financial field":(39.906,-75.168),"philadelphia stadium":(39.906,-75.168),
@@ -67,9 +72,8 @@ VENUE_GEO = {
     "freedom mortgage pavilion":(39.9436,-75.132),
 }
 
-SOCCER_KW = ["soccer","match","brazil vs","france vs","croatia vs","ghana","ivory coast vs","ecuador","haiti","curaçao","curacao","round of 16","fan festival","world cup"]
 A250_KW = ["250th","semiquincentennial","52 weeks","firsts","first-ival","red white blue","wawa welcome","declaration","bells across","ring it on","flag fest","founding futures","ted democracy"]
-SPORTS_KW = ["mlb","all-star","pga","championship","ncaa","basketball","cycling","golf"]
+SPORTS_KW = ["soccer","mlb","all-star","pga","championship","ncaa","basketball","cycling","golf"]
 ARTS_KW = ["art","museum","exhibition","exhibit","gallery","mural","what now","artphilly","flower show","lantern","ministry of awe","ballet","orchestra","film festival"]
 PARADE_KW = ["parade","juneteenth","odunde","procession"]
 FIREWORKS_KW = ["fireworks","july 4","fourth of july","independence day"]
@@ -78,7 +82,6 @@ FESTIVAL_KW = ["festival","fest","carnival","summerfest"]
 def categorize(title, desc=""):
     t = (title+" "+desc).lower()
     if any(k in t for k in FIREWORKS_KW): return "fireworks"
-    if any(k in t for k in SOCCER_KW): return "fifa"
     if any(k in t for k in PARADE_KW): return "parade"
     if any(k in t for k in A250_KW): return "america250"
     if any(k in t for k in SPORTS_KW): return "concert"
@@ -97,7 +100,7 @@ def geocode(v):
     return 39.9524,-75.1636
 
 # Feed events: same keywords, but default to Arts instead of 250th; "concert" is the app's Sports bucket
-TEAM_KW = ["eagles","phillies","sixers","76ers","flyers","philadelphia union","temple owls","villanova"]
+TEAM_KW = ["eagles","phillies","sixers","76ers","flyers","philadelphia union","union vs","temple owls","villanova"]
 # Whole-word matches (so "band" skips "husband", "drag" skips "dragon"); checked in this order
 FOOD_KW = ["food","foodie","eats","tasting","brunch","dinner","supper","chef","cooking","culinary","cocktail","cocktails",
            "wine","beer","brewery","whiskey","bourbon","sake","pizza","cheesesteak","bakery","baking","dessert","restaurant week"]
@@ -349,28 +352,6 @@ def _parse_vp_page(soup, url, verbose=False):
         if verbose: print(f"  PARSE ERROR: {e}",file=sys.stderr)
         return None
 
-# ═══ SOURCE 3: Soccer Matches (protected) ═══
-def get_soccer():
-    ms = [
-        ("Ivory Coast vs Ecuador","2026-06-14","7:00 PM","Group E opener."),
-        ("Brazil vs Haiti","2026-06-19","9:00 PM","Group C. Brazil's first match."),
-        ("France vs Playoff Winner","2026-06-22","5:00 PM","Group I. France faces the playoff winner."),
-        ("Curaçao vs Ivory Coast","2026-06-25","4:00 PM","Group E final matchday."),
-        ("Croatia vs Ghana","2026-06-27","5:00 PM","Group L. Last group stage in Philadelphia."),
-        ("Round of 16 Match","2026-07-04","5:00 PM","Knockout round on America's 250th Anniversary."),
-    ]
-    evs = [{"id":make_id(t,d),"title":t,"date":d,"time":tm,"venue":"Philadelphia Stadium (Lincoln Financial Field)",
-            "addr":"1 Lincoln Financial Field Way","lat":39.906,"lng":-75.168,"cat":"fifa","free":False,
-            "description":desc,"source":"hardcoded","ticketUrl":"https://www.fifa.com/tickets",
-            "priority":5,"protected":True} for t,d,tm,desc in ms]
-    evs.append({"id":make_id("Soccer Fan Festival at Lemon Hill","2026-06-11"),
-        "title":"Soccer Fan Festival at Lemon Hill","date":"2026-06-11","end_date":"2026-07-13",
-        "time":"All Day","venue":"Lemon Hill, Fairmount Park","addr":"Sedgley Dr, Fairmount Park",
-        "lat":39.9715,"lng":-75.183,"cat":"fifa","free":True,
-        "description":"5-week watch party festival. Up to 25K daily. Big screens, food, music.",
-        "source":"hardcoded","priority":5,"protected":True})
-    return evs
-
 # ═══ SOURCE 4: City Events ═══
 def get_city():
     raw = [
@@ -442,7 +423,7 @@ def _feed_event(title, date, end, tm, venue, addr, lat, lng, desc, url, source, 
     ev = {"id":make_id(title,date),"title":title,"date":date,"time":tm,
           "venue":venue[:150] or "Philadelphia","addr":addr[:200],"lat":round(float(lat),5),"lng":round(float(lng),5),
           "cat":categorize_feed(title,desc),"free":free or "free" in (title+" "+desc).lower(),
-          "description":desc,"source":source,"priority":2}
+          "description":desc,"source":source,"priority":2,"seen":datetime.now().strftime("%Y-%m-%d")}
     if url: ev["ticketUrl"]=url
     if end and end>date: ev["end_date"]=end
     return ev
@@ -535,14 +516,20 @@ def scrape_ticketmaster(verbose=False):
         if verbose: print("[ticketmaster] No TICKETMASTER_API_KEY — skipped")
         return []
     now = datetime.now(timezone.utc)
-    params = {"apikey":key,"latlong":"39.9526,-75.1652","radius":15,"unit":"miles","size":150,"sort":"date,asc",
+    params = {"apikey":key,"latlong":"39.9526,-75.1652","radius":15,"unit":"miles","size":TM_PAGE_SIZE,"sort":"date,asc",
               "startDateTime":now.strftime("%Y-%m-%dT%H:%M:%SZ"),
               "endDateTime":(now+timedelta(days=FEED_HORIZON_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")}
-    try:
-        r = requests.get(TICKETMASTER_URL, params=params, headers=HEADERS, timeout=REQUEST_TIMEOUT); r.raise_for_status()
-        raw = r.json().get("_embedded",{}).get("events",[])
-    except Exception as e:
-        print(f"[ticketmaster] ERROR: {type(e).__name__}",file=sys.stderr); return []
+    raw = []
+    # Discovery API caps deep paging at size*page < 1000; stay well under its 5 req/sec limit
+    for page in range(TM_MAX_PAGES):
+        try:
+            r = requests.get(TICKETMASTER_URL, params={**params,"page":page}, headers=HEADERS, timeout=REQUEST_TIMEOUT); r.raise_for_status()
+            data = r.json()
+        except Exception as e:
+            print(f"[ticketmaster] ERROR page {page}: {type(e).__name__}",file=sys.stderr); break
+        raw += data.get("_embedded",{}).get("events",[])
+        if page+1 >= (data.get("page") or {}).get("totalPages",0): break
+        time.sleep(0.5)
     events = []
     for e in raw:
         v = (e.get("_embedded",{}).get("venues") or [{}])[0]
@@ -561,6 +548,18 @@ def scrape_ticketmaster(verbose=False):
     events = [e for e in events if _feed_ok(e)]
     if verbose: print(f"[ticketmaster] Total: {len(events)}")
     return events
+
+# ═══ Carry-over for feeds that fail ═══
+def carry_over(source, fresh, prev_path, verbose=False):
+    """A feed that returns nothing today (blocked, down) keeps its still-upcoming events
+    from the previous events.json, as long as they were last seen within CARRY_DAYS."""
+    if fresh: return fresh
+    try: prev = json.loads(Path(prev_path).read_text(encoding="utf-8")).get("events",[])
+    except Exception: return fresh
+    cutoff = (datetime.now()-timedelta(days=CARRY_DAYS)).strftime("%Y-%m-%d")
+    kept = [e for e in prev if e.get("source")==source and e.get("seen","")>=cutoff]
+    if verbose and kept: print(f"[carry-over] {source}: feed empty today, keeping {len(kept)} from last run")
+    return kept
 
 # ═══ Dedup + Filter + Sort ═══
 def dedup(events):
@@ -585,24 +584,23 @@ def sort_events(events):
 
 # ═══ Main ═══
 def main():
-    ap = argparse.ArgumentParser(description="PhillyHub Event Scraper v2.0")
+    ap = argparse.ArgumentParser(description="PhillyHub Event Scraper v2.1")
     ap.add_argument("--output","-o",default="events.json")
     ap.add_argument("--verbose","-v",action="store_true")
     ap.add_argument("--dry-run",action="store_true")
     args = ap.parse_args()
 
-    print("═══ PhillyHub Event Scraper v2.0 ═══\n")
+    print("═══ PhillyHub Event Scraper v2.1 ═══\n")
     all_ev = []
 
-    soccer = get_soccer(); all_ev.extend(soccer); print(f"  ⚽ Soccer: {len(soccer)}")
     city = get_city(); all_ev.extend(city); print(f"  🏛  City: {len(city)}")
     manual = load_manual(args.verbose); all_ev.extend(manual); print(f"  ✏️  Manual: {len(manual)}")
     vp = scrape_visitphilly(args.verbose); all_ev.extend(vp); print(f"  🌐 Visit Philly: {len(vp)}")
     vp_urls = {e.get("link","") for e in vp if e.get("link")}
     dphl = scrape_discoverphl(vp_urls,args.verbose); all_ev.extend(dphl); print(f"  🔗 DiscoverPHL: {len(dphl)}")
-    eb = scrape_eventbrite(args.verbose); all_ev.extend(eb); print(f"  🎟  Eventbrite: {len(eb)}")
-    tribe = scrape_tribe(args.verbose); all_ev.extend(tribe); print(f"  🏙  Center City District: {len(tribe)}")
-    tmk = scrape_ticketmaster(args.verbose); all_ev.extend(tmk); print(f"  🎤 Ticketmaster: {len(tmk)}")
+    eb = carry_over("eventbrite.com", scrape_eventbrite(args.verbose), args.output, args.verbose); all_ev.extend(eb); print(f"  🎟  Eventbrite: {len(eb)}")
+    tribe = carry_over("centercityphila.org", scrape_tribe(args.verbose), args.output, args.verbose); all_ev.extend(tribe); print(f"  🏙  Center City District: {len(tribe)}")
+    tmk = carry_over("ticketmaster.com", scrape_ticketmaster(args.verbose), args.output, args.verbose); all_ev.extend(tmk); print(f"  🎤 Ticketmaster: {len(tmk)}")
 
     print(f"\n  Raw total: {len(all_ev)}")
     dd = dedup(all_ev); print(f"  After dedup: {len(dd)}")
