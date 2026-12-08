@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "scraped_at": "2026-12-08T00:21:59.670809+00:00",
-  "event_count": 133,
+  "scraped_at": "2026-12-08T22:15:12.357397+00:00",
+  "event_count": 134,
   "events": [
     {
       "id": "ev_453e6ed0",
@@ -208,6 +208,21 @@
       "seen": "2026-12-08",
       "ticketUrl": "https://centercityphila.org/event/happy-hour-at-the-rothman-orthopaedics-cabin/2026-12-08/",
       "end_date": "2027-02-05"
+    },
+    {
+      "id": "ev_eba4e79f",
+      "title": "Seeking Profit and Powerat the Independence Seaport Museum",
+      "date": "2026-12-08",
+      "time": "Various",
+      "venue": "Philadelphia",
+      "addr": "Philadelphia, PA 19106",
+      "lat": 39.9524,
+      "lng": -75.1636,
+      "cat": "festival",
+      "free": false,
+      "description": "",
+      "source": "visitphilly.com",
+      "priority": 1
     },
     {
       "id": "ev_ea35b003",
