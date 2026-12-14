@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "scraped_at": "2026-12-13T02:36:22.247394+00:00",
-  "event_count": 82,
+  "scraped_at": "2026-12-14T02:21:38.392003+00:00",
+  "event_count": 77,
   "events": [
     {
       "id": "ev_453e6ed0",
@@ -20,79 +20,9 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "ev_58f30414",
-      "title": "The Holiday Sway Party",
-      "date": "2026-12-12",
-      "time": "See listing",
-      "venue": "Fringe Bar",
-      "addr": "140 North Christopher Columbus Boulevard, Philadelphia",
-      "lat": 39.95337,
-      "lng": -75.14029,
-      "cat": "nightlife",
-      "free": false,
-      "description": "Holiday drinks, an ugly sweater contest, and a packed dance floor with the Sway fam. Tis the season & we're gonna make the yuletide GAAYYY!",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/the-holiday-sway-party-tickets-2005514858930",
-      "end_date": "2026-12-13"
-    },
-    {
-      "id": "ev_3e78d7ae",
-      "title": "Porkroll :: Naughty or Nice",
-      "date": "2026-12-12",
-      "time": "See listing",
-      "venue": "Broad Hall",
-      "addr": "699 N. Broad Street, Philadelphia",
-      "lat": 39.96668,
-      "lng": -75.16006,
-      "cat": "festival",
-      "free": false,
-      "description": "Porkroll returns to Broad Hall on Saturday, December 12th for a holiday edition with DJs Manny Ward and Redevil.",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/porkroll-naughty-or-nice-tickets-2004929592382",
-      "end_date": "2026-12-13"
-    },
-    {
-      "id": "ev_7eae5095",
-      "title": "Slay Bells: A Holiday-Themed Drag Brunch!",
-      "date": "2026-12-13",
-      "time": "See listing",
-      "venue": "Vera Cherry Hill",
-      "addr": "2310 Marlton Pike West, Cherry Hill",
-      "lat": 39.92557,
-      "lng": -75.04736,
-      "cat": "food",
-      "free": false,
-      "description": "Hosted by Vinchelle!",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/slay-bells-a-holiday-themed-drag-brunch-tickets-2004729243132"
-    },
-    {
-      "id": "ev_fb065646",
-      "title": "NExT Philadelphia Presents: Eagles Watch Party @ Bookers Restaurant and Bar",
-      "date": "2026-12-13",
-      "time": "See listing",
-      "venue": "Booker's Restaurant & Bar",
-      "addr": "5021 Baltimore Avenue, Philadelphia",
-      "lat": 39.94802,
-      "lng": -75.2243,
-      "cat": "concert",
-      "free": false,
-      "description": "Come join the NExT Philadelphia Young Professionals at the Bookers Restaurant and Bar in West Philadelphia. Meet us in the Bayou Lounge!",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/next-philadelphia-presents-eagles-watch-party-bookers-restaurant-and-bar-tickets-2003152273373"
-    },
-    {
-      "id": "ev_03665e62",
+      "id": "ev_809cfda9",
       "title": "Made in Philadelphia Holiday Market",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "12:00 PM",
       "venue": "Dilworth Park",
       "addr": "1 S. 15th St., Philadelphia",
@@ -103,24 +33,9 @@
       "description": "Shop small this season with handcrafted gifts from local makers. Check back soon for a list of vendors. The market closes at 5 p.m. on Thanksgiving and Christmas Eve and is closed Christmas Day.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-13",
-      "ticketUrl": "https://centercityphila.org/event/made-in-philadelphia-holiday-market/2026-12-13/",
+      "seen": "2026-12-14",
+      "ticketUrl": "https://centercityphila.org/event/made-in-philadelphia-holiday-market/2026-12-14/",
       "end_date": "2027-01-01"
-    },
-    {
-      "id": "ev_6d6436b6",
-      "title": "Semiquincentennial Exhibits at the Frances M. Maguire Art Museum at St. Joseph's University",
-      "date": "2026-12-13",
-      "time": "Various",
-      "venue": "5600 City Ave. Philadelphia",
-      "addr": "5600 City Ave. Philadelphia, PA 19131",
-      "lat": 39.9524,
-      "lng": -75.1636,
-      "cat": "america250",
-      "free": false,
-      "description": "Learn about current and upcoming exhibitions at the Frances M. Maguire Art Museum on the campus of Saint Joseph's University.",
-      "source": "visitphilly.com",
-      "priority": 1
     },
     {
       "id": "ev_27a77f4e",
@@ -136,9 +51,9 @@
       "description": "Join us with your friends and coworkers Monday through Friday at the Rothman Orthopaedics Cabin, for a fun night out sipping discounted drinks featuring Basil Hayden® bourbon and Sam Adams Lager. The Cabin also offers light bites and sandwiches.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-13",
+      "seen": "2026-12-14",
       "ticketUrl": "https://centercityphila.org/event/happy-hour-at-the-rothman-orthopaedics-cabin/2026-12-14/",
-      "end_date": "2027-02-11"
+      "end_date": "2027-02-12"
     },
     {
       "id": "ev_52813202",
@@ -307,7 +222,7 @@
       "description": "Thursday nights, college students pay $3 admission for the Rothman Orthopaedic Ice Rink with valid student ID. Online reservations are encouraged. Reserve your ticket today. Discount is valid for one 90 minute session. Skate rental not included. Discounts cannot be combined with other offers and are not valid on Christmas Eve or New Year’s Eve.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-13",
+      "seen": "2026-12-14",
       "ticketUrl": "https://centercityphila.org/event/college-nights-presented-by-temple-university-2/2026-12-17/",
       "end_date": "2027-02-11"
     },
@@ -1109,9 +1024,9 @@
       "description": "Start the weekend right with live music in the Rothman Orthopaedics Cabin.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-13",
+      "seen": "2026-12-14",
       "ticketUrl": "https://centercityphila.org/event/fireside-fridays/2027-01-08/",
-      "end_date": "2027-02-05"
+      "end_date": "2027-02-12"
     },
     {
       "id": "ev_16c677f4",
@@ -1161,7 +1076,7 @@
       "description": "Test your knowledge and win prizes on trivia Thursdays hosted by LunchMoney Quizzo.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-13",
+      "seen": "2026-12-14",
       "ticketUrl": "https://centercityphila.org/event/trivia/2027-01-14/",
       "end_date": "2027-02-11"
     },
@@ -1280,7 +1195,7 @@
       "description": "Visit the Rothman Orthopaedics Cabin for a complimentary taste of Basil Hayden® bourbon and enjoy specialty cocktails made throughout the day.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-13",
+      "seen": "2026-12-14",
       "ticketUrl": "https://centercityphila.org/event/whiskey-and-bourbon-tasting/"
     },
     {
@@ -1297,7 +1212,7 @@
       "description": "Bring your gently used book(s) to swap, grab a beer and meet local bestselling author Jo Piazza. After the swap, visit the Page Burners pop-up shop for more great reads. Register for one of the two book swap time slots, available at 1 p.m. and 2:30 p.m. Tickets are $10 each. Learn more and register today .",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-13",
+      "seen": "2026-12-14",
       "ticketUrl": "https://centercityphila.org/event/books-and-brews-philly-book-swap/"
     },
     {
@@ -1348,7 +1263,7 @@
       "description": "Admission to the Rothman Orthopaedics Ice Rink is free Mondays and Tuesdays in February. Skate rental not included.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-13",
+      "seen": "2026-12-14",
       "ticketUrl": "https://centercityphila.org/event/free-in-february-presented-by-rothman-orthopaedics/2027-02-01/",
       "end_date": "2027-02-09"
     },
@@ -1400,7 +1315,7 @@
       "description": "Celebrate the Year of the Goat with a visit from the Philly Goat Project, a prancing lion, traditional Chinese dancers, red envelope giveaway, food and more. Ice skating sessions are available until 11 p.m. The winter season at Dilworth Park is presented by Rothman Orthopaedics Institute, Temple University, Suntory Global Spirits and Boston Beer. All programs are weather permitting and subject to ",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-13",
+      "seen": "2026-12-14",
       "ticketUrl": "https://centercityphila.org/event/lunar-new-year/"
     }
   ]
