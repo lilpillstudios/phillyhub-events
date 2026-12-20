@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "scraped_at": "2026-12-19T15:43:23.857554+00:00",
-  "event_count": 64,
+  "scraped_at": "2026-12-20T15:58:22.320562+00:00",
+  "event_count": 55,
   "events": [
     {
       "id": "ev_453e6ed0",
@@ -38,23 +38,6 @@
       "end_date": "2026-12-20"
     },
     {
-      "id": "ev_033e6500",
-      "title": "HOUSE OF POETS - SEASONED DIALOGUE",
-      "date": "2026-12-19",
-      "time": "See listing",
-      "venue": "The Loft 215",
-      "addr": "2930 Jasper Street, Philadelphia",
-      "lat": 39.99259,
-      "lng": -75.1181,
-      "cat": "festival",
-      "free": false,
-      "description": "PHIILY'S NEWEST HOME FOR SPOKEN WORD. A NEW HOUSE, BUT THE SAME HEARTBEAT OF HOME.",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/house-of-poets-seasoned-dialogue-tickets-2005212804477"
-    },
-    {
       "id": "ev_1bf7a54a",
       "title": "ARE N BEE PHILLY | All R&B All Night — 90s Classics & 2000s Favorites",
       "date": "2026-12-19",
@@ -89,175 +72,6 @@
       "seen": "2026-12-06",
       "ticketUrl": "https://www.eventbrite.com/e/afro-caribbean-extravaganza-tickets-2005104007061",
       "end_date": "2026-12-20"
-    },
-    {
-      "id": "ev_bebbde15",
-      "title": "The Funeral (Clown Funeral)",
-      "date": "2026-12-19",
-      "time": "See listing",
-      "venue": "Ground Floor",
-      "addr": "901 North Delaware Avenue, Philadelphia",
-      "lat": 39.96258,
-      "lng": -75.13565,
-      "cat": "music",
-      "free": false,
-      "description": "An immersive clown fueled mock ceremony! bands, djs, circus, facepainters and more! AND its a FUNDRAISER!",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/the-funeral-clown-funeral-tickets-2003384992442"
-    },
-    {
-      "id": "ev_380c4acc",
-      "title": "Philadelphia Christmas Bar Crawl 2026",
-      "date": "2026-12-19",
-      "time": "See listing",
-      "venue": "Strangelove's",
-      "addr": "216 South 11th Street, Philadelphia",
-      "lat": 39.9481,
-      "lng": -75.15922,
-      "cat": "nightlife",
-      "free": false,
-      "description": "Join us for the ultimate Christmas Bar Crawl in Philadelphia, where the holiday spirit and good times collide on December 19th, 2026!",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/philadelphia-christmas-bar-crawl-2026-tickets-1612339343379"
-    },
-    {
-      "id": "ev_f70c7555",
-      "title": "The Get Up Christmas Mixer",
-      "date": "2026-12-19",
-      "time": "See listing",
-      "venue": "The Loft 215",
-      "addr": "2930 Jasper St, Philadelphia",
-      "lat": 39.99259,
-      "lng": -75.1181,
-      "cat": "festival",
-      "free": false,
-      "description": "Celebrate the Christmas season with The Get Up at our biggest event of the year!",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/the-get-up-christmas-mixer-tickets-2005495685582"
-    },
-    {
-      "id": "ev_d2421a59",
-      "title": "Intimate Sound Immersion for Stress Reduction & Deep Rest",
-      "date": "2026-12-19",
-      "time": "See listing",
-      "venue": "Mount Ephraim",
-      "addr": "Private Location, Mount Ephraim",
-      "lat": 39.88218,
-      "lng": -75.09324,
-      "cat": "festival",
-      "free": false,
-      "description": "A shared restorative experience limited to eight guests, creating space for deep rest, grounding, and reconnection.",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/intimate-sound-immersion-for-stress-reduction-deep-rest-tickets-2003859292085"
-    },
-    {
-      "id": "ev_6ebf8d14",
-      "title": "Trap Pilates Sculpt + Socialize Pop Up with Holiday Market",
-      "date": "2026-12-19",
-      "time": "See listing",
-      "venue": "Gather Athletic Club",
-      "addr": "1900 Market Street, Philadelphia",
-      "lat": 39.95331,
-      "lng": -75.17311,
-      "cat": "festival",
-      "free": false,
-      "description": "Come ready to sculpt to a rap playlist & meet new people! Post-class social hour with goodies, bites, and a holiday market to shop!",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/trap-pilates-sculpt-socialize-pop-up-with-holiday-market-tickets-2005155951428"
-    },
-    {
-      "id": "ev_e39f144c",
-      "title": "Lenwood Jones Funeral Home Grand Opening & Black Tie Affair",
-      "date": "2026-12-19",
-      "time": "See listing",
-      "venue": "Lenwood Jones Funeral Home - North",
-      "addr": "2508-10 N. Broad Street, Philadelphia",
-      "lat": 39.99134,
-      "lng": -75.15561,
-      "cat": "festival",
-      "free": true,
-      "description": "You’re cordially invited to celebrate the Grand Opening & Black Tie Affair of Lenwood Jones Funeral Home–North.",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/lenwood-jones-funeral-home-grand-opening-black-tie-affair-tickets-2005713210204"
-    },
-    {
-      "id": "ev_c3f1fac0",
-      "title": "The Open Manuscript: A Creative Writing & Storytelling Open Mic",
-      "date": "2026-12-19",
-      "time": "See listing",
-      "venue": "Walnut Street West Library",
-      "addr": "201 South 40th Street, Philadelphia",
-      "lat": 39.95382,
-      "lng": -75.20246,
-      "cat": "music",
-      "free": true,
-      "description": "Share original stories and works in progress at this open mic celebrating creative writing, storytelling, and the Philly writer community!",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/the-open-manuscript-a-creative-writing-storytelling-open-mic-tickets-2004315204732"
-    },
-    {
-      "id": "ev_5b920ff2",
-      "title": "The Thread's Gathering at the Parkway Central Library",
-      "date": "2026-12-19",
-      "time": "See listing",
-      "venue": "Parkway Central Library",
-      "addr": "1901 Vine Street, Philadelphia",
-      "lat": 39.95956,
-      "lng": -75.17104,
-      "cat": "festival",
-      "free": true,
-      "description": "Join us to experience & celebrate The Thread installation, an art & storytelling project to honor grief & connection.",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/the-threads-gathering-at-the-parkway-central-library-tickets-2004583238428"
-    },
-    {
-      "id": "ev_c783a22e",
-      "title": "Made in Philadelphia Holiday Market",
-      "date": "2026-12-19",
-      "time": "12:00 PM",
-      "venue": "Dilworth Park",
-      "addr": "1 S. 15th St., Philadelphia",
-      "lat": 39.9524,
-      "lng": -75.1636,
-      "cat": "festival",
-      "free": false,
-      "description": "Shop small this season with handcrafted gifts from local makers. Check back soon for a list of vendors. The market closes at 5 p.m. on Thanksgiving and Christmas Eve and is closed Christmas Day.",
-      "source": "centercityphila.org",
-      "priority": 2,
-      "seen": "2026-12-19",
-      "ticketUrl": "https://centercityphila.org/event/made-in-philadelphia-holiday-market-13/",
-      "end_date": "2027-01-01"
-    },
-    {
-      "id": "ev_0b00572e",
-      "title": "Seeking Profit and Powerat the Independence Seaport Museum",
-      "date": "2026-12-19",
-      "time": "Various",
-      "venue": "Philadelphia",
-      "addr": "Philadelphia, PA 19106",
-      "lat": 39.9524,
-      "lng": -75.1636,
-      "cat": "festival",
-      "free": false,
-      "description": "",
-      "source": "visitphilly.com",
-      "priority": 1
     },
     {
       "id": "ev_934d5f31",
@@ -396,6 +210,24 @@
       "ticketUrl": "https://www.eventbrite.com/e/ukrainian-bandurist-chorus-presents-a-ukrainian-christmas-philadelphiapa-tickets-2003896653835"
     },
     {
+      "id": "ev_1ceb9575",
+      "title": "Made in Philadelphia Holiday Market",
+      "date": "2026-12-20",
+      "time": "12:00 PM",
+      "venue": "Dilworth Park",
+      "addr": "1 S. 15th St., Philadelphia",
+      "lat": 39.9524,
+      "lng": -75.1636,
+      "cat": "festival",
+      "free": false,
+      "description": "Shop small this season with handcrafted gifts from local makers. Check back soon for a list of vendors. The market closes at 5 p.m. on Thanksgiving and Christmas Eve and is closed Christmas Day.",
+      "source": "centercityphila.org",
+      "priority": 2,
+      "seen": "2026-12-20",
+      "ticketUrl": "https://centercityphila.org/event/made-in-philadelphia-holiday-market/2026-12-20/",
+      "end_date": "2027-01-01"
+    },
+    {
       "id": "ev_0e7550ff",
       "title": "A Time for Libertyat Eastern State Penitentiary",
       "date": "2026-12-20",
@@ -405,6 +237,21 @@
       "lat": 39.9524,
       "lng": -75.1636,
       "cat": "america250",
+      "free": false,
+      "description": "",
+      "source": "visitphilly.com",
+      "priority": 1
+    },
+    {
+      "id": "ev_e293f03f",
+      "title": "Seeking Profit and Powerat the Independence Seaport Museum",
+      "date": "2026-12-20",
+      "time": "Various",
+      "venue": "Philadelphia",
+      "addr": "Philadelphia, PA 19106",
+      "lat": 39.9524,
+      "lng": -75.1636,
+      "cat": "festival",
       "free": false,
       "description": "",
       "source": "visitphilly.com",
@@ -441,9 +288,9 @@
       "description": "Join us with your friends and coworkers Monday through Friday at the Rothman Orthopaedics Cabin, for a fun night out sipping discounted drinks featuring Basil Hayden® bourbon and Sam Adams Lager. The Cabin also offers light bites and sandwiches.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-19",
+      "seen": "2026-12-20",
       "ticketUrl": "https://centercityphila.org/event/happy-hour-at-the-rothman-orthopaedics-cabin/2026-12-21/",
-      "end_date": "2027-02-17"
+      "end_date": "2027-02-18"
     },
     {
       "id": "ev_0cb2d3ae",
@@ -716,9 +563,9 @@
       "description": "Thursday nights, college students pay $3 admission for the Rothman Orthopaedic Ice Rink with valid student ID. Online reservations are encouraged. Reserve your ticket today. Discount is valid for one 90 minute session. Skate rental not included. Discounts cannot be combined with other offers and are not valid on Christmas Eve or New Year’s Eve.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-19",
+      "seen": "2026-12-20",
       "ticketUrl": "https://centercityphila.org/event/college-nights-presented-by-temple-university-2/2027-01-07/",
-      "end_date": "2027-02-11"
+      "end_date": "2027-02-18"
     },
     {
       "id": "ev_d10494f7",
@@ -786,7 +633,7 @@
       "description": "Start the weekend right with live music in the Rothman Orthopaedics Cabin.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-19",
+      "seen": "2026-12-20",
       "ticketUrl": "https://centercityphila.org/event/fireside-fridays/2027-01-08/",
       "end_date": "2027-02-12"
     },
@@ -838,9 +685,9 @@
       "description": "Test your knowledge and win prizes on trivia Thursdays hosted by LunchMoney Quizzo.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-19",
+      "seen": "2026-12-20",
       "ticketUrl": "https://centercityphila.org/event/trivia/2027-01-14/",
-      "end_date": "2027-02-11"
+      "end_date": "2027-02-18"
     },
     {
       "id": "ev_297e6cfb",
@@ -957,7 +804,7 @@
       "description": "Visit the Rothman Orthopaedics Cabin for a complimentary taste of Basil Hayden® bourbon and enjoy specialty cocktails made throughout the day.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-19",
+      "seen": "2026-12-20",
       "ticketUrl": "https://centercityphila.org/event/whiskey-and-bourbon-tasting/"
     },
     {
@@ -974,7 +821,7 @@
       "description": "Bring your gently used book(s) to swap, grab a beer and meet local bestselling author Jo Piazza. After the swap, visit the Page Burners pop-up shop for more great reads. Register for one of the two book swap time slots, available at 1 p.m. and 2:30 p.m. Tickets are $10 each. Learn more and register today .",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-19",
+      "seen": "2026-12-20",
       "ticketUrl": "https://centercityphila.org/event/books-and-brews-philly-book-swap/"
     },
     {
@@ -1025,7 +872,7 @@
       "description": "Admission to the Rothman Orthopaedics Ice Rink is free Mondays and Tuesdays in February. Skate rental not included.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-19",
+      "seen": "2026-12-20",
       "ticketUrl": "https://centercityphila.org/event/free-in-february-presented-by-rothman-orthopaedics/2027-02-01/",
       "end_date": "2027-02-16"
     },
@@ -1077,7 +924,7 @@
       "description": "Celebrate the Year of the Goat with a visit from the Philly Goat Project, a prancing lion, traditional Chinese dancers, red envelope giveaway, food and more. Ice skating sessions are available until 11 p.m. The winter season at Dilworth Park is presented by Rothman Orthopaedics Institute, Temple University, Suntory Global Spirits and Boston Beer. All programs are weather permitting and subject to ",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-19",
+      "seen": "2026-12-20",
       "ticketUrl": "https://centercityphila.org/event/lunar-new-year/"
     },
     {
@@ -1094,7 +941,7 @@
       "description": "Whether you’re a seasoned enthusiast or simply looking for a fun night out with that special someone, enjoy an engaging and curated experience during this Valentine’s Day Cocktail class. Tastings and classes are $42 per person; reservations required. Please check back soon for reservation details.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-19",
+      "seen": "2026-12-20",
       "ticketUrl": "https://centercityphila.org/event/valentines-day-cocktail-making-classes/"
     }
   ]
