@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "scraped_at": "2026-12-24T17:34:48.069416+00:00",
-  "event_count": 43,
+  "scraped_at": "2026-12-25T17:30:59.696770+00:00",
+  "event_count": 41,
   "events": [
     {
       "id": "ev_453e6ed0",
@@ -18,23 +18,6 @@
       "source": "city",
       "priority": 3,
       "end_date": "2026-12-31"
-    },
-    {
-      "id": "ev_0cb2d3ae",
-      "title": "3rd Annual Chrono Kev's Christmas Toy Giveaway",
-      "date": "2026-12-24",
-      "time": "See listing",
-      "venue": "5411 Oxford Ave",
-      "addr": "5411 Oxford Avenue, Philadelphia",
-      "lat": 40.03053,
-      "lng": -75.0847,
-      "cat": "festival",
-      "free": true,
-      "description": "Join us in person for the 3rd Annual Chrono Kev's Christmas Toy Giveaway—holiday cheer and toys for the kids!",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/3rd-annual-chrono-kevs-christmas-toy-giveaway-tickets-2004780537555"
     },
     {
       "id": "ev_46ec434b",
@@ -55,57 +38,6 @@
       "end_date": "2026-12-25"
     },
     {
-      "id": "ev_556e0acf",
-      "title": "Made in Philadelphia Holiday Market",
-      "date": "2026-12-24",
-      "time": "12:00 PM",
-      "venue": "Dilworth Park",
-      "addr": "1 S. 15th St., Philadelphia",
-      "lat": 39.9524,
-      "lng": -75.1636,
-      "cat": "festival",
-      "free": false,
-      "description": "Shop small this season with handcrafted gifts from local makers. Check back soon for a list of vendors. The market closes at 5 p.m. on Thanksgiving and Christmas Eve and is closed Christmas Day.",
-      "source": "centercityphila.org",
-      "priority": 2,
-      "seen": "2026-12-24",
-      "ticketUrl": "https://centercityphila.org/event/made-in-philadelphia-holiday-market-16/",
-      "end_date": "2027-01-01"
-    },
-    {
-      "id": "ev_f6ad137d",
-      "title": "Happy Hour at the Rothman Orthopaedics Cabin",
-      "date": "2026-12-24",
-      "time": "5:00 PM",
-      "venue": "Dilworth Park",
-      "addr": "1 S. 15th St., Philadelphia",
-      "lat": 39.9524,
-      "lng": -75.1636,
-      "cat": "nightlife",
-      "free": false,
-      "description": "Join us with your friends and coworkers Monday through Friday at the Rothman Orthopaedics Cabin, for a fun night out sipping discounted drinks featuring Basil Hayden® bourbon and Sam Adams Lager. The Cabin also offers light bites and sandwiches.",
-      "source": "centercityphila.org",
-      "priority": 2,
-      "seen": "2026-12-24",
-      "ticketUrl": "https://centercityphila.org/event/happy-hour-at-the-rothman-orthopaedics-cabin/2026-12-24/",
-      "end_date": "2027-02-19"
-    },
-    {
-      "id": "ev_a0a325bc",
-      "title": "Seeking Profit and Powerat the Independence Seaport Museum",
-      "date": "2026-12-24",
-      "time": "Various",
-      "venue": "Philadelphia",
-      "addr": "Philadelphia, PA 19106",
-      "lat": 39.9524,
-      "lng": -75.1636,
-      "cat": "festival",
-      "free": false,
-      "description": "",
-      "source": "visitphilly.com",
-      "priority": 1
-    },
-    {
       "id": "ev_3fa08bc2",
       "title": "Afro Caribbean Christmas Extravaganza",
       "date": "2026-12-25",
@@ -124,17 +56,35 @@
       "end_date": "2026-12-26"
     },
     {
-      "id": "ev_d7c1634f",
-      "title": "Washington Crossing Commemorates 250 Years",
+      "id": "ev_cbcbc0ca",
+      "title": "Happy Hour at the Rothman Orthopaedics Cabin",
+      "date": "2026-12-25",
+      "time": "5:00 PM",
+      "venue": "Dilworth Park",
+      "addr": "1 S. 15th St., Philadelphia",
+      "lat": 39.9524,
+      "lng": -75.1636,
+      "cat": "nightlife",
+      "free": false,
+      "description": "Join us with your friends and coworkers Monday through Friday at the Rothman Orthopaedics Cabin, for a fun night out sipping discounted drinks featuring Basil Hayden® bourbon and Sam Adams Lager. The Cabin also offers light bites and sandwiches.",
+      "source": "centercityphila.org",
+      "priority": 2,
+      "seen": "2026-12-25",
+      "ticketUrl": "https://centercityphila.org/event/happy-hour-at-the-rothman-orthopaedics-cabin/2026-12-25/",
+      "end_date": "2027-02-19"
+    },
+    {
+      "id": "ev_3bd2748b",
+      "title": "Seeking Profit and Powerat the Independence Seaport Museum",
       "date": "2026-12-25",
       "time": "Various",
       "venue": "Philadelphia",
-      "addr": "",
+      "addr": "Philadelphia, PA 19106",
       "lat": 39.9524,
       "lng": -75.1636,
-      "cat": "america250",
+      "cat": "festival",
       "free": false,
-      "description": "Don’t Miss the Boat for a Once-in-a-Lifetime Celebration of America’s 250th Anniversary! The Countdown to 2026 December 25, 2026, marks the 250th anniversary of a pivotal moment in our nation’s founding: George Washington’s daring crossing of the Delaware River. This courageous act, and the military victories that followed, turned the tide of the American Revolution",
+      "description": "",
       "source": "visitphilly.com",
       "priority": 1
     },
@@ -156,19 +106,22 @@
       "ticketUrl": "https://www.eventbrite.com/e/stand-up-with-strings-tickets-1995603290161"
     },
     {
-      "id": "ev_7d08c6ec",
-      "title": "Sky Hopinka: Red Metal Dustat the Barnes Foundation",
+      "id": "ev_4b6835f1",
+      "title": "Made in Philadelphia Holiday Market",
       "date": "2026-12-26",
-      "time": "Various",
-      "venue": "Philadelphia",
-      "addr": "Philadelphia, PA 19130",
+      "time": "12:00 PM",
+      "venue": "Dilworth Park",
+      "addr": "1 S. 15th St., Philadelphia",
       "lat": 39.9524,
       "lng": -75.1636,
       "cat": "festival",
-      "free": true,
-      "description": "Explore a new installation by artist Sky Hopinka, on view March 2026–January 2027, at the Barnes Foundation. Free and open to the public.",
-      "source": "visitphilly.com",
-      "priority": 1
+      "free": false,
+      "description": "Shop small this season with handcrafted gifts from local makers. Check back soon for a list of vendors. The market closes at 5 p.m. on Thanksgiving and Christmas Eve and is closed Christmas Day.",
+      "source": "centercityphila.org",
+      "priority": 2,
+      "seen": "2026-12-25",
+      "ticketUrl": "https://centercityphila.org/event/made-in-philadelphia-holiday-market-14/",
+      "end_date": "2027-01-01"
     },
     {
       "id": "ev_dad1cc8b",
@@ -356,7 +309,7 @@
       "description": "Thursday nights, college students pay $3 admission for the Rothman Orthopaedic Ice Rink with valid student ID. Online reservations are encouraged. Reserve your ticket today. Discount is valid for one 90 minute session. Skate rental not included. Discounts cannot be combined with other offers and are not valid on Christmas Eve or New Year’s Eve.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-24",
+      "seen": "2026-12-25",
       "ticketUrl": "https://centercityphila.org/event/college-nights-presented-by-temple-university-2/2027-01-07/",
       "end_date": "2027-02-18"
     },
@@ -426,7 +379,7 @@
       "description": "Start the weekend right with live music in the Rothman Orthopaedics Cabin.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-24",
+      "seen": "2026-12-25",
       "ticketUrl": "https://centercityphila.org/event/fireside-fridays/2027-01-08/",
       "end_date": "2027-02-19"
     },
@@ -478,7 +431,7 @@
       "description": "Test your knowledge and win prizes on trivia Thursdays hosted by LunchMoney Quizzo.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-24",
+      "seen": "2026-12-25",
       "ticketUrl": "https://centercityphila.org/event/trivia/2027-01-14/",
       "end_date": "2027-02-18"
     },
@@ -498,6 +451,21 @@
       "priority": 2,
       "seen": "2026-12-06",
       "ticketUrl": "https://www.eventbrite.com/e/pretty-girls-founders-day-celebration-hosted-by-pmo-tpo-udo-chapters-tickets-2005605532136"
+    },
+    {
+      "id": "ev_0bbeb230",
+      "title": "Sky Hopinka: Red Metal Dustat the Barnes Foundation",
+      "date": "2027-01-18",
+      "time": "Various",
+      "venue": "Philadelphia",
+      "addr": "Philadelphia, PA 19130",
+      "lat": 39.9524,
+      "lng": -75.1636,
+      "cat": "festival",
+      "free": true,
+      "description": "Explore a new installation by artist Sky Hopinka, on view March 2026–January 2027, at the Barnes Foundation. Free and open to the public.",
+      "source": "visitphilly.com",
+      "priority": 1
     },
     {
       "id": "ev_937e5682",
@@ -582,7 +550,7 @@
       "description": "Visit the Rothman Orthopaedics Cabin for a complimentary taste of Basil Hayden® bourbon and enjoy specialty cocktails made throughout the day.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-24",
+      "seen": "2026-12-25",
       "ticketUrl": "https://centercityphila.org/event/whiskey-and-bourbon-tasting/"
     },
     {
@@ -599,7 +567,7 @@
       "description": "Bring your gently used book(s) to swap, grab a beer and meet local bestselling author Jo Piazza. After the swap, visit the Page Burners pop-up shop for more great reads. Register for one of the two book swap time slots, available at 1 p.m. and 2:30 p.m. Tickets are $10 each. Learn more and register today .",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-24",
+      "seen": "2026-12-25",
       "ticketUrl": "https://centercityphila.org/event/books-and-brews-philly-book-swap/"
     },
     {
@@ -650,7 +618,7 @@
       "description": "Admission to the Rothman Orthopaedics Ice Rink is free Mondays and Tuesdays in February. Skate rental not included.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-24",
+      "seen": "2026-12-25",
       "ticketUrl": "https://centercityphila.org/event/free-in-february-presented-by-rothman-orthopaedics/2027-02-01/",
       "end_date": "2027-02-16"
     },
@@ -702,7 +670,7 @@
       "description": "Celebrate the Year of the Goat with a visit from the Philly Goat Project, a prancing lion, traditional Chinese dancers, red envelope giveaway, food and more. Ice skating sessions are available until 11 p.m. The winter season at Dilworth Park is presented by Rothman Orthopaedics Institute, Temple University, Suntory Global Spirits and Boston Beer. All programs are weather permitting and subject to ",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-24",
+      "seen": "2026-12-25",
       "ticketUrl": "https://centercityphila.org/event/lunar-new-year/"
     },
     {
@@ -719,7 +687,7 @@
       "description": "Whether you’re a seasoned enthusiast or simply looking for a fun night out with that special someone, enjoy an engaging and curated experience during this Valentine’s Day Cocktail class. Tastings and classes are $42 per person; reservations required. Please check back soon for reservation details.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-24",
+      "seen": "2026-12-25",
       "ticketUrl": "https://centercityphila.org/event/valentines-day-cocktail-making-classes/"
     },
     {
