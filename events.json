@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "scraped_at": "2026-12-25T17:30:59.696770+00:00",
-  "event_count": 41,
+  "scraped_at": "2026-12-26T16:47:24.562843+00:00",
+  "event_count": 40,
   "events": [
     {
       "id": "ev_453e6ed0",
@@ -20,24 +20,6 @@
       "end_date": "2026-12-31"
     },
     {
-      "id": "ev_46ec434b",
-      "title": "ESSENTIAL THURSDAYS",
-      "date": "2026-12-24",
-      "time": "See listing",
-      "venue": "A King’s Cafe",
-      "addr": "218 West Chelten Avenue, Philadelphia",
-      "lat": 40.03108,
-      "lng": -75.17942,
-      "cat": "food",
-      "free": true,
-      "description": "Essential Thursdays at A King’s Cafe — NO COVER $8 shots $10 drinks $10 eats $20 hookahs $150 bottles DJ Catdaddyn Pete vibes all night",
-      "source": "eventbrite.com",
-      "priority": 2,
-      "seen": "2026-12-06",
-      "ticketUrl": "https://www.eventbrite.com/e/essential-thursdays-tickets-1988019927118",
-      "end_date": "2026-12-25"
-    },
-    {
       "id": "ev_3fa08bc2",
       "title": "Afro Caribbean Christmas Extravaganza",
       "date": "2026-12-25",
@@ -54,39 +36,6 @@
       "seen": "2026-12-06",
       "ticketUrl": "https://www.eventbrite.com/e/afro-caribbean-christmas-extravaganza-tickets-2004382760794",
       "end_date": "2026-12-26"
-    },
-    {
-      "id": "ev_cbcbc0ca",
-      "title": "Happy Hour at the Rothman Orthopaedics Cabin",
-      "date": "2026-12-25",
-      "time": "5:00 PM",
-      "venue": "Dilworth Park",
-      "addr": "1 S. 15th St., Philadelphia",
-      "lat": 39.9524,
-      "lng": -75.1636,
-      "cat": "nightlife",
-      "free": false,
-      "description": "Join us with your friends and coworkers Monday through Friday at the Rothman Orthopaedics Cabin, for a fun night out sipping discounted drinks featuring Basil Hayden® bourbon and Sam Adams Lager. The Cabin also offers light bites and sandwiches.",
-      "source": "centercityphila.org",
-      "priority": 2,
-      "seen": "2026-12-25",
-      "ticketUrl": "https://centercityphila.org/event/happy-hour-at-the-rothman-orthopaedics-cabin/2026-12-25/",
-      "end_date": "2027-02-19"
-    },
-    {
-      "id": "ev_3bd2748b",
-      "title": "Seeking Profit and Powerat the Independence Seaport Museum",
-      "date": "2026-12-25",
-      "time": "Various",
-      "venue": "Philadelphia",
-      "addr": "Philadelphia, PA 19106",
-      "lat": 39.9524,
-      "lng": -75.1636,
-      "cat": "festival",
-      "free": false,
-      "description": "",
-      "source": "visitphilly.com",
-      "priority": 1
     },
     {
       "id": "ev_9b222de4",
@@ -119,9 +68,42 @@
       "description": "Shop small this season with handcrafted gifts from local makers. Check back soon for a list of vendors. The market closes at 5 p.m. on Thanksgiving and Christmas Eve and is closed Christmas Day.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-25",
+      "seen": "2026-12-26",
       "ticketUrl": "https://centercityphila.org/event/made-in-philadelphia-holiday-market-14/",
       "end_date": "2027-01-01"
+    },
+    {
+      "id": "ev_52b54b0e",
+      "title": "Seeking Profit and Powerat the Independence Seaport Museum",
+      "date": "2026-12-26",
+      "time": "Various",
+      "venue": "Philadelphia",
+      "addr": "Philadelphia, PA 19106",
+      "lat": 39.9524,
+      "lng": -75.1636,
+      "cat": "festival",
+      "free": false,
+      "description": "",
+      "source": "visitphilly.com",
+      "priority": 1
+    },
+    {
+      "id": "ev_0837158c",
+      "title": "Happy Hour at the Rothman Orthopaedics Cabin",
+      "date": "2026-12-28",
+      "time": "5:00 PM",
+      "venue": "Dilworth Park",
+      "addr": "1 S. 15th St., Philadelphia",
+      "lat": 39.9524,
+      "lng": -75.1636,
+      "cat": "nightlife",
+      "free": false,
+      "description": "Join us with your friends and coworkers Monday through Friday at the Rothman Orthopaedics Cabin, for a fun night out sipping discounted drinks featuring Basil Hayden® bourbon and Sam Adams Lager. The Cabin also offers light bites and sandwiches.",
+      "source": "centercityphila.org",
+      "priority": 2,
+      "seen": "2026-12-26",
+      "ticketUrl": "https://centercityphila.org/event/happy-hour-at-the-rothman-orthopaedics-cabin/2026-12-28/",
+      "end_date": "2027-02-19"
     },
     {
       "id": "ev_dad1cc8b",
@@ -309,7 +291,7 @@
       "description": "Thursday nights, college students pay $3 admission for the Rothman Orthopaedic Ice Rink with valid student ID. Online reservations are encouraged. Reserve your ticket today. Discount is valid for one 90 minute session. Skate rental not included. Discounts cannot be combined with other offers and are not valid on Christmas Eve or New Year’s Eve.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-25",
+      "seen": "2026-12-26",
       "ticketUrl": "https://centercityphila.org/event/college-nights-presented-by-temple-university-2/2027-01-07/",
       "end_date": "2027-02-18"
     },
@@ -379,7 +361,7 @@
       "description": "Start the weekend right with live music in the Rothman Orthopaedics Cabin.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-25",
+      "seen": "2026-12-26",
       "ticketUrl": "https://centercityphila.org/event/fireside-fridays/2027-01-08/",
       "end_date": "2027-02-19"
     },
@@ -431,7 +413,7 @@
       "description": "Test your knowledge and win prizes on trivia Thursdays hosted by LunchMoney Quizzo.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-25",
+      "seen": "2026-12-26",
       "ticketUrl": "https://centercityphila.org/event/trivia/2027-01-14/",
       "end_date": "2027-02-18"
     },
@@ -550,7 +532,7 @@
       "description": "Visit the Rothman Orthopaedics Cabin for a complimentary taste of Basil Hayden® bourbon and enjoy specialty cocktails made throughout the day.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-25",
+      "seen": "2026-12-26",
       "ticketUrl": "https://centercityphila.org/event/whiskey-and-bourbon-tasting/"
     },
     {
@@ -567,7 +549,7 @@
       "description": "Bring your gently used book(s) to swap, grab a beer and meet local bestselling author Jo Piazza. After the swap, visit the Page Burners pop-up shop for more great reads. Register for one of the two book swap time slots, available at 1 p.m. and 2:30 p.m. Tickets are $10 each. Learn more and register today .",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-25",
+      "seen": "2026-12-26",
       "ticketUrl": "https://centercityphila.org/event/books-and-brews-philly-book-swap/"
     },
     {
@@ -618,7 +600,7 @@
       "description": "Admission to the Rothman Orthopaedics Ice Rink is free Mondays and Tuesdays in February. Skate rental not included.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-25",
+      "seen": "2026-12-26",
       "ticketUrl": "https://centercityphila.org/event/free-in-february-presented-by-rothman-orthopaedics/2027-02-01/",
       "end_date": "2027-02-16"
     },
@@ -670,7 +652,7 @@
       "description": "Celebrate the Year of the Goat with a visit from the Philly Goat Project, a prancing lion, traditional Chinese dancers, red envelope giveaway, food and more. Ice skating sessions are available until 11 p.m. The winter season at Dilworth Park is presented by Rothman Orthopaedics Institute, Temple University, Suntory Global Spirits and Boston Beer. All programs are weather permitting and subject to ",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-25",
+      "seen": "2026-12-26",
       "ticketUrl": "https://centercityphila.org/event/lunar-new-year/"
     },
     {
@@ -687,7 +669,7 @@
       "description": "Whether you’re a seasoned enthusiast or simply looking for a fun night out with that special someone, enjoy an engaging and curated experience during this Valentine’s Day Cocktail class. Tastings and classes are $42 per person; reservations required. Please check back soon for reservation details.",
       "source": "centercityphila.org",
       "priority": 2,
-      "seen": "2026-12-25",
+      "seen": "2026-12-26",
       "ticketUrl": "https://centercityphila.org/event/valentines-day-cocktail-making-classes/"
     },
     {
